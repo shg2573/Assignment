@@ -1,0 +1,22 @@
+#navbar{
+    height: 50px;
+    border: 2px;
+    border-color: black;
+    background-color: royalblue;
+    border-style: solid;
+    display: flex;
+    color: white;
+    gap: 20px;
+    justify-content:start;
+    align-items: center;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 25%;
+    border: 2px;
+}
+body{
+    background-image: linear-gradient(to bottom,black,black);
+    color:white;
+}
